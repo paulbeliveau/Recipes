@@ -12,6 +12,6 @@ Spread the ricotta mixture into the center of the stacked rice paper, leaving a 
 
 Fold each side of rice paper inwards to form a square. Brush top lightly with remaining egg wash and sprinkle with @sesame seeds{2%tbsp}.
 
-Transfer to a parchment lined baking sheet and bake at 400F for ~{10} minutes or until golden and crispy.
+Transfer to a parchment lined baking sheet and bake at 400F for ~{10%minutes} or until golden and crispy.
 
 Drizzle with @honey{}(optional) and serve warm.
